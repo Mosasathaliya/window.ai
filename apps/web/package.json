@@ -18,7 +18,7 @@
     "@webcontainer/api": "1.1.3",
     "clsx": "^1.2.1",
     "nanoid": "4.0.2",
-    "next": "13.4.4",
+    "next": "14.2.35",
     "puro": "0.8.4",
     "react": "18.2.0",
     "react-cookie": "^4.1.1",
